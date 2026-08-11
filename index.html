@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "مولّد تذاكر مؤتمر البرمجة",
+  "description": "موقع تجريبي لإنشاء تذكرة رقمية لمؤتمر البرمجة.",
+  "inLanguage": "ar"
+}
+</script>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="description" content="احجز تذكرتك لمؤتمر البرمجة في حلب وأنشئ تذكرتك الرقمية بسهولة وسرعة.">
+  <meta property="og:title" content="مولّد تذاكر مؤتمر البرمجة">
+  <meta
+    property="og:description"
+    content="أنشئ تذكرتك الرقمية لمؤتمر البرمجة بسهولة وسرعة."
+  >
+  <meta property="og:type" content="website">
+  <meta
+    property="og:image"
+    content="https://mohammed00-nour.github.io/conference-ticket-generator/assets/images/og-image.png"
+  >
+  <meta
+    property="og:url"
+    content="https://mohammed00-nour.github.io/conference-ticket-generator/"
+  >
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link
+  rel="canonical"
+  href="https://mohammed00-nour.github.io/conference-ticket-generator/">
+
+  <title>موّلد تذاكر مؤتمر البرمجة في حلب | Conference ticket generator</title>
+
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: #3d52a3; }
+  </style>
+</head>
+<body>
+
+  <main class="parent min-h-screen md:bg-[url('./assets/images/background-desktop.png')] bg-[url('./assets/images/background-mobile.png')] bg-cover bg-center bg-no-repeat relative">
+    <img src="./assets/images/pattern-lines.svg" alt="" class="absolute ">
+    <img src="./assets/images/pattern-circle.svg" alt="" class="absolute md:w-[150px] w-[100px] top-[-70px]">
+    <img src="./assets/images/pattern-circle.svg" alt="" class="absolute md:w-[150px] w-[100px] top-[65%] md:top-[50%] left-[70%] md:left-[65%]">
+    <img src="./assets/images/pattern-squiggly-line-bottom-desktop.svg" alt="" class="absolute bottom-0 md:w-[500px] w-[300px]">
+    <img src="./assets/images/pattern-squiggly-line-top.svg" alt="" class="absolute right-0 md:w-[400px] w-[150px] ">
+      <header>
+        <img src="./assets/images/logo-full.svg" alt="logo | شعار واسم مؤتمر البرمجة " class="mx-auto py-[20px] w-[150px] md:w-[220px]" >
+      </header>
+      <section id="login-one" class="">
+        <h1 class="text-[#FFF] md:text-[40px] text-[30px] text-center font-bold max-w-[600px] px-5 w-full mx-auto "> موّلد تذكرتك لمؤتمر البرمجة في حلب</h1>
+        <p class="text-center text-[#ddd] mb-[30px]">
+            أنشئ تذكرتك الرقمية لمؤتمر البرمجة وأدخل معلوماتك للحصول على تذكرتك بسهولة.
+
+        </p>
+        <form action="" id="login-one11" class="text-[#FFF] flex flex-col justify-center items-center relative z-10">
+          <label for="image" id="labelImage" class="w-[300px] mb-[20px]">Upload Avatar
+            <div class="cursor-pointer border-dashed border-[#AAA] bg-white/10 border-2 rounded-[10px] flex justify-center flex-col items-center p-[20px] my-[8px] w-full min-h-[120px] hover:bg-white/15 transition">
+              <img src="./assets/images/icon-upload.svg" alt="ايقونة تحميل الصورة" class="w-8 h-8 mb-2 bg-[#4b486a] rounded">
+              <p>Drag and drop or click to upload</p>
+            </div>
+            <p class="text-xs text-gray-300 flex items-center gap-1">
+              <img src="./assets/images/icon-info.svg" alt="">  
+              Upload your photo (JPG or PNG, max size: 500KB).
+            </p>
+          </label>
+          <input type="file" name="image" accept="image/png, image/jpeg" id="image" required class="hidden">
+
+          <label for="name" class="w-[300px]" >Full Name </label>
+          <input type="text" id="name" class="w-[300px] mb-[20px] border rounded-[6px] border-[#fff] px-[8px] py-[4px] outline-none  bg-white/10 hover:bg-white/15 transition " required>
+
+          <label for="email" class="w-[300px]"> Email Address </label>
+          <input type="email" class="w-[300px] mb-[20px] border rounded-[6px] border-[#fff] px-[8px] py-[4px] outline-none  bg-white/10 hover:bg-white/15 transition" id="email" required placeholder="example@email.com">
+
+          <label for="git" class="w-[300px]"> GitHub Username </label>
+          <input type="text" class="w-[300px] mb-[20px] border rounded-[6px] border-[#fff] px-[8px] py-[4px] outline-none  bg-white/10 hover:bg-white/15 transition" required id="git" placeholder="@yourusername">
+
+          <button type="submit" id="ticket" class="w-[300px] mb-[20px] border rounded-[6px] border-[#f57261] hover:bg-[#e16151] px-[8px] font-bold text-[#000] py-[4px] outline-none  bg-[#f57261]">Generate My Ticket</button>
+        </form>
+      </section>
+      <section id="show-tiket" class="relative z-[19] hidden">
+        <h1 class="text-[#FFF] md:text-[40px] text-[30px] text-center font-bold max-w-[600px] px-5 w-full my-[20px] mx-auto">Congrats, <span id="ticket-name" class=" bg-linear-to-r from-[#f57261] to-[#FFF] bg-clip-text text-transparent">Full Name!</span> Your ticket is ready.</h1>
+
+          <p class="text-[#aaa] w-[300px] text-center mx-auto md:my-[20px] mt-[40px]">
+            We've emailed your ticket to <span id="ticket-email" class="text-[#f57261]">mohammmed@gmail.com</span> and will send updates in the run up to the event. 
+          </p>
+          <div class="relative md:w-[400px] w-[280px] mx-auto">
+            <img src="./assets/images/pattern-ticket.svg" alt="بطاقة الحجز" class="mx-auto  my-[60px] md:w-[400px] w-[280px] ">
+            <div class="text-[#FFF] absolute  left-[5%] top-[0%] p-1 flex  flex-col gap-8 z-[188]">
+              <div >
+                <img src="./assets/images/logo-full.svg" alt="" class="md:w-[200px] pt-[10px] w-[150px]">
+                <p class="text-gray-300 md:text-[14px] text-[10px] pl-10">Jan 31, 2025 / Austin, TX</p>
+              </div>
+              <div class="flex gap-4 C items-center">
+                <img src="" alt="صورة المشاهد" id="ticket-image" class="w-12 h-12 rounded-lg" >
+                <div>
+                  <h2 class="md:text-[20px] text-[14px]" id="ticket-name2"></h2>
+                  <p class="flex md:text-[20px] text-[12px]"><img src="./assets/images/icon-github.svg" alt=""> <span id="ticket-gethub"></span></p>
+                </div>
+
+              </div>
+              <p class="absolute md:top-[50%] top-[40%] md:left-[140%] left-[120%] rotate-90 z-189 text-gray-300">#01609</p>
+            </div>
+          </div>
+      </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>

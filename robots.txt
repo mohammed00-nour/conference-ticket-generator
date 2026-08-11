@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammed00-nour.github.io/conference-ticket-generator/sitemap.xml
